@@ -1,0 +1,31 @@
+{
+    "testCaseCreateAccountHappy": {
+      "inputValues": {
+        "inputName": "morpheus",
+        "inputJob": "leader"
+      },
+      "expected": {
+        "statusCode": 201
+      }
+    },
+
+  "testCaseMissingName": {
+    "inputValues": {
+      "inputJob": "leader"
+    },
+    "expected": {
+      "statusCode": 201
+    }
+  },
+
+  "testCaseMissingJob": {
+    "inputValues": {
+      "inputName": "morpheus",
+      "inputJob": "invalid"
+    },
+    "expected": {
+      "statusCode": 201
+    }
+  }
+
+}

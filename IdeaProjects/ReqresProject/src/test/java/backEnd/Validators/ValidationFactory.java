@@ -10,7 +10,6 @@ public class ValidationFactory {
     static {
         strategies.put("statusCode", StatusCodeValidator.class);
         strategies.put("statusLine", StatusLineValidator.class);
-        // aici mai poți adăuga validatori noi (ex. bodyValidator etc.)
     }
 
     public static ValidationStrategy getValidator(String key) {

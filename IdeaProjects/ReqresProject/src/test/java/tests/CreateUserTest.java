@@ -20,7 +20,6 @@ public class CreateUserTest {
         );
         UsersServices usersServices = new UsersServices("https://reqres.in/");
 
-        // aleg manual ce cazuri rulez
         TestCases[] selectedCases = {
                 TestCases.HAPPY,
                 TestCases.MISSING_EMAIL,

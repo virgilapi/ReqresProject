@@ -7,7 +7,6 @@ public class ValidatorFactory {
         switch (serviceName) {
             case "createUser":
                 return new CreateUserValidator();
-            // alte servicii => alți validatori
             default:
                 throw new IllegalArgumentException("No validator for service: " + serviceName);
         }

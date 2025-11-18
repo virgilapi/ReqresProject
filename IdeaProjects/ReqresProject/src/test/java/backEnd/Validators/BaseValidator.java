@@ -8,10 +8,8 @@ import java.util.Iterator;
 public abstract class BaseValidator {
 
     public final void validate(Response response, JSONObject expected) {
-        // validări comune
         validateCommon(response, expected);
 
-        // validări specifice lăsate la copii
         validateSpecific(response, expected);
     }
 

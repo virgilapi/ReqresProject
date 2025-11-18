@@ -11,7 +11,6 @@ import java.io.InputStream;
 import java.util.Iterator;
 
 public class DataManager {
-// un reader pentru fisierele JSON
     private final JSONObject template;
     private final JSONObject testCases;
 
